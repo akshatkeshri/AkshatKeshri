@@ -1,16 +1,25 @@
-## Hi there 👋
+# Akshat Keshri
+### Data Analyst & ML Engineer
 
-<!--
-**akshatkeshri/AkshatKeshri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build end-to-end data pipelines — from exploratory analysis 
+and feature engineering to deploying predictive models as 
+production-ready microservices. B.Tech. Computer Science 
+(Data Science) at SRM Institute + AI/ML Certification, 
+IIT Patna × Masai School.
 
-Here are some ideas to get you started:
+Focused on turning raw, messy datasets into scalable products 
+that drive real business decisions — not just notebooks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Currently**
+- 🔍 Open to Data Analyst & ML Engineer roles
+- 🛠️ Building projects in customer analytics and risk modeling
+- 📍 Based in India | Open to remote
+
+---
+
+**Tech Stack**
+
+`Python` `SQL` `XGBoost` `Scikit-Learn` `FastAPI` `Docker`
+`Pandas` `NumPy` `PostgreSQL` `Tableau` `Git`
